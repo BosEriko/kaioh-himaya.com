@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Kaioh Himaya",
-  description: "Minimalist digital experiences.",
+  description: "Proprietor of a somewhat haunted feline related establishment",
 };
 
 export default function RootLayout({
