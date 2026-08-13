@@ -2,19 +2,26 @@ import Image from "next/image";
 
 const links = [
   {
-    label: "Instagram",
-    href: "https://instagram.com/",
+    label: "Twitter",
+    href: "https://x.com/KaiHimaya",
     icon: (
       <svg viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="3.5" y="3.5" width="17" height="17" rx="4" />
-        <circle cx="12" cy="12" r="4" />
-        <circle cx="17.5" cy="6.7" r="1" className="fill" />
+        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24h-6.657l-5.214-6.817-5.963 6.817H1.684l7.73-8.835L1.258 2.25H8.084l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+      </svg>
+    ),
+  },
+  {
+    label: "TikTok",
+    href: "https://www.tiktok.com/@kaioh_himaya",
+    icon: (
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M16.6 5.82a4.77 4.77 0 0 1-1.1-2.95h-3.05v12.1a2.78 2.78 0 1 1-1.91-2.64V9.22a5.84 5.84 0 1 0 4.96 5.76V8.84a7.8 7.8 0 0 0 4.55 1.46V7.25a4.78 4.78 0 0 1-3.45-1.43Z" />
       </svg>
     ),
   },
   {
     label: "Twitch",
-    href: "https://twitch.tv/",
+    href: "https://www.twitch.tv/kaihimaya",
     icon: (
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M4 4h16v11l-4 4h-4l-3 2v-2H4z" />
@@ -129,7 +136,7 @@ export default function Home() {
             ))}
           </nav>
 
-          <a className="iriam" href="https://us.iriam.com/" target="_blank" rel="noreferrer">
+          <a className="iriam" href="https://web.iriam.app/s/user/e3LJqQuqnS?uuid=765ce53e" target="_blank" rel="noreferrer">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <rect x="7" y="2.5" width="10" height="19" rx="2" />
               <path d="M10 5h4" />
