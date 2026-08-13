@@ -34,6 +34,30 @@ const links = [
   },
 ];
 
+function Texture() {
+  const rows = Array.from({ length: 40 });
+  const columns = Array.from({ length: 40 });
+
+  return (
+    <div className="texture">
+      {rows.map((_, row) => (
+        <div
+          key={row}
+          className={`texture-row ${row % 2 === 1 ? "staggered" : ""}`}
+        >
+          {columns.map((_, column) => (
+            <img
+              key={column}
+              src="/assets/cat.png"
+              alt=""
+            />
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function Arrow({ diagonal = false }: { diagonal?: boolean }) {
   return (
     <svg className="arrow" viewBox="0 0 24 24" aria-hidden="true">
@@ -55,7 +79,7 @@ function Arrow({ diagonal = false }: { diagonal?: boolean }) {
 export default function Home() {
   return (
     <main className="site">
-      <div className="texture" aria-hidden="true" />
+      <Texture />
 
       <section className="card">
         <div className="persona-wrap">
@@ -86,10 +110,13 @@ export default function Home() {
               <br />
               HIMAYA
             </h1>
+
             <span className="rule" />
+
             <p className="desktop-description">
               Proprietor of a somewhat haunted feline related establishment
             </p>
+
             <p className="mobile-description">
               Proprietor of a somewhat haunted feline related establishment
             </p>
@@ -97,7 +124,14 @@ export default function Home() {
 
           <nav className="links" aria-label="Social links">
             {links.map((link, index) => (
-              <a key={link.label} href={link.href} target={link.href.startsWith("http") ? "_blank" : undefined} rel="noreferrer">
+              <a
+                key={link.label}
+                href={link.href}
+                target={
+                  link.href.startsWith("http") ? "_blank" : undefined
+                }
+                rel="noreferrer"
+              >
                 <span className="link-icon">{link.icon}</span>
                 <span>{link.label}</span>
                 <Arrow diagonal={index === 2} />
@@ -110,6 +144,7 @@ export default function Home() {
               <rect x="3.5" y="6" width="17" height="12" rx="1.5" />
               <path d="m4.5 7 7.5 6 7.5-6" />
             </svg>
+
             <span>Contact Me</span>
           </a>
 
