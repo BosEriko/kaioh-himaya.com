@@ -131,7 +131,7 @@ export default function Home() {
               >
                 <span className="link-icon">{link.icon}</span>
                 <span>{link.label}</span>
-                <Arrow diagonal={index === 2} />
+                <Arrow />
               </a>
             ))}
           </nav>
