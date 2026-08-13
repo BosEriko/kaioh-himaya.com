@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "KaiOh Himaya",
+  title: "Kaioh Himaya",
   description: "Minimalist digital experiences.",
 };
 

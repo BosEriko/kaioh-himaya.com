@@ -61,10 +61,9 @@ export default function Home() {
         <div className="persona-wrap">
           <Image
             src="/assets/persona.png"
-            alt="KaiOh Himaya"
+            alt="Kaioh Himaya"
             fill
             priority
-            sizes="(max-width: 700px) 132px, 46vw"
             className="persona"
           />
         </div>
@@ -89,16 +88,10 @@ export default function Home() {
             </h1>
             <span className="rule" />
             <p className="desktop-description">
-              Curating elevated digital experiences. A fusion of
-              <br />
-              minimalist architecture and striking, high-contrast
-              <br />
-              aesthetics.
+              Proprietor of a somewhat haunted feline related establishment
             </p>
             <p className="mobile-description">
-              Minimalist designs for premium brands.
-              <br />
-              Elevating digital spaces.
+              Proprietor of a somewhat haunted feline related establishment
             </p>
           </header>
 

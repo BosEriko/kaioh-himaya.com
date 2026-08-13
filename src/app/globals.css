@@ -47,7 +47,7 @@ a {
   background-image:
     linear-gradient(rgba(15, 17, 17, 0.28), rgba(15, 17, 17, 0.28)),
     url("/assets/cat.png");
-  background-size: 231px 303px;
+  background-size: 200px auto;
   background-position: center;
   filter: contrast(0.9);
 }
