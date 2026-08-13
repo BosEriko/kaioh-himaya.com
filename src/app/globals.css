@@ -76,6 +76,19 @@ a {
   transform-origin: 48% 55%;
 }
 
+.persona-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to right,
+    transparent 55%,
+    #171918 85%,
+    #171918 100%
+  );
+}
+
 .content {
   position: relative;
   display: flex;
