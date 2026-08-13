@@ -148,7 +148,7 @@ export default function Home() {
             <span>Contact Me</span>
           </a>
 
-          <footer>© 2024 AURUM.</footer>
+          <footer>© 2024 <a href="https://boseriko.com/" target="_blank">BosEriko</a></footer>
         </div>
       </section>
     </main>
