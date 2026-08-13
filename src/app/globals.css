@@ -44,12 +44,32 @@ a {
   inset: 0;
   z-index: 0;
   opacity: 0.14;
+  filter: contrast(0.9);
+  overflow: hidden;
+}
+
+.texture::before {
+  content: "";
+  position: absolute;
+
+  /* Make the repeating surface much larger than the viewport */
+  width: 200%;
+  height: 200%;
+  left: -50%;
+  top: -50%;
+
   background-image:
-    linear-gradient(rgba(15, 17, 17, 0.28), rgba(15, 17, 17, 0.28)),
+    linear-gradient(
+      rgba(15, 17, 17, 0.28),
+      rgba(15, 17, 17, 0.28)
+    ),
     url("/assets/cat.png");
+
   background-size: 200px auto;
   background-position: center;
-  filter: contrast(0.9);
+  background-repeat: repeat;
+
+  transform: rotate(60deg);
 }
 
 .card {
