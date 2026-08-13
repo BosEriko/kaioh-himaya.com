@@ -22,16 +22,6 @@ const links = [
       </svg>
     ),
   },
-  {
-    label: "Portfolio",
-    href: "#",
-    icon: (
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="3.5" y="5" width="17" height="14" rx="1.5" />
-        <path d="M3.5 9h17M8 5V3.5h8V5" />
-      </svg>
-    ),
-  },
 ];
 
 function Texture() {
@@ -139,16 +129,17 @@ export default function Home() {
             ))}
           </nav>
 
-          <a className="contact" href="mailto:hello@example.com">
+          <a className="iriam" href="https://us.iriam.com/" target="_blank" rel="noreferrer">
             <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="3.5" y="6" width="17" height="12" rx="1.5" />
-              <path d="m4.5 7 7.5 6 7.5-6" />
+              <rect x="7" y="2.5" width="10" height="19" rx="2" />
+              <path d="M10 5h4" />
+              <circle cx="12" cy="18.5" r="1" />
             </svg>
 
-            <span>Contact Me</span>
+            <span>Iriam</span>
           </a>
 
-          <footer>© 2024 <a href="https://boseriko.com/" target="_blank">BosEriko</a></footer>
+          <footer>© {new Date().getFullYear()}{" "} <a href="https://boseriko.com/" target="_blank">BosEriko</a></footer>
         </div>
       </section>
     </main>

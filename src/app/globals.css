@@ -200,8 +200,28 @@ h1 {
   stroke-width: 1.6;
 }
 
-.contact {
-  display: none;
+
+.iriam {
+  height: 36px;
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--gold);
+  color: #171817;
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 1.3px;
+}
+
+.iriam svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
 }
 
 footer {
@@ -313,29 +333,6 @@ footer {
   .arrow {
     width: 15px;
     height: 15px;
-  }
-
-  .contact {
-    height: 36px;
-    margin-top: 18px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background: var(--gold);
-    color: #171817;
-    font-family: "DM Mono", monospace;
-    font-size: 8px;
-    font-weight: 500;
-    letter-spacing: 1.3px;
-  }
-
-  .contact svg {
-    width: 14px;
-    height: 14px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.7;
   }
 
   footer {
