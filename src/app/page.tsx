@@ -1,4 +1,5 @@
 import Image from "next/image";
+import CatRunner from "./cat-runner";
 
 const links = [
   {
@@ -95,6 +96,7 @@ export default function Home() {
   return (
     <main className="site">
       <Texture />
+      <CatRunner />
 
       <section className="card">
         <div className="persona-wrap">
